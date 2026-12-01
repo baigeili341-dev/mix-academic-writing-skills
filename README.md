@@ -8,6 +8,7 @@
 &nbsp;![version](https://img.shields.io/badge/version-1.0.0-2f8f57?style=flat-square)
 &nbsp;![skills](https://img.shields.io/badge/skills-9_skills_+_1_rule-1c1a15?style=flat-square)
 &nbsp;![compatible](https://img.shields.io/badge/compatible-Antigravity_%7C_Codex_%7C_Claude_Code-555?style=flat-square)
+&nbsp;[![中文](https://img.shields.io/badge/README-中文版-1f6feb?style=flat-square)](README_ZH.md)
 
 </div>
 
