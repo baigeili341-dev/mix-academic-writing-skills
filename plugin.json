@@ -1,0 +1,13 @@
+{
+  "name": "mix-academic-writing-skills",
+  "displayName": "Mix Academic Writing Skills",
+  "version": "1.0.0",
+  "description": "End-to-end academic writing, scientific figure, anti-defensive narrative, English humanizing, peer-review, and rebuttal skill suite for Antigravity, Codex, and Claude Code.",
+  "suggestedPrompts": [
+    "Draft a scientific manuscript section in IMRAD format with flowing prose",
+    "Create a publication-grade scientific figure for journal submission",
+    "Refine my paper narrative to remove defensive writing and sharpen the main claim",
+    "Run a final-pass English humanizer on my manuscript draft without altering numbers or citations",
+    "Run a pre-submission self-review or draft a point-by-point rebuttal to reviewers"
+  ]
+}
